@@ -1,4 +1,4 @@
-# Input and sampling FAQ
+# FAQ
 
 This page consolidates answers from resolved support issues. It was last
 checked against the `develop` branch on 2026-07-20.
